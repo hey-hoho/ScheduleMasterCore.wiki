@@ -23,6 +23,7 @@ Welcome to the ScheduleMaster wiki!
 
 - [使用API接入任务](https://github.com/hey-hoho/ScheduleMasterCore/blob/master/docs/2-%E4%BD%BF%E7%94%A8API%E6%8E%A5%E5%85%A5%E4%BB%BB%E5%8A%A1.md)
 
+- [延时任务](https://github.com/hey-hoho/ScheduleMasterCore/blob/master/docs/2-%E5%BB%B6%E6%97%B6%E4%BB%BB%E5%8A%A1.md)
 
 ### 原理解析
 
